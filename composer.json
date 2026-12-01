@@ -5,7 +5,8 @@
   "license": "MIT",
   "require": {
     "php": "^8.2",
-    "entelisteam/lbaf-core": "^4.0"
+    "entelisteam/lbaf-core": "^5.0",
+    "entelisteam/lbaf-mysql": "^2.0"
   },
   "require-dev": {
     "entelisteam/lbaf-rector": "^1.0",
